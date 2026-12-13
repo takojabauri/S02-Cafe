@@ -1,35 +1,4 @@
-jabauri@Takos-MacBook-Air cafe % node cafe.js
-Corner Cafe is Open
-customer: Nino
-order: 1X Latte
-Total: 6 Gel
-Payment: false
-string number boolean
-====Template literal====
-customer: Nino
-order: 1 X Latte
-Total: 6 Gel
-Payment: false
----after change---
-order: 2X Latte
-price: 12 gel
-payment: true
-jabauri@Takos-MacBook-Air cafe % node cafe.js
-Corner Cafe is Open
-customer: Nino
-order: 1X Latte
-Total: 6 Gel
-Payment: false
-string number boolean
-====Template literal====
-customer: Nino
-order: 1 X Latte
-Total: 6 Gel
-Payment: false
----after change---
-order: 2X Latte
-price: 12 gel
-payment: true
+
 
 
 ====================================
