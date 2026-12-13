@@ -1,13 +1,10 @@
+# Corner Cafe
 
+**Customer:** Nino  
+**Order:** 2 x Latte  
+**Total:** 12 GEL  
+**Paid:** true  
 
+---
 
-====================================
-                     Corner Cafe.                  
-=====================================
-customer: Nino
-order: 2 X Latte
-total: 12 Gel
-Payment: true
-=====================================
-         thank you for your visit
-=====================================
+*Thank you for your visit!*
