@@ -1,4 +1,4 @@
-## Terminal Output
+## შედეგი 
 
 ```text
 jabauri@Takos-MacBook-Air cafe % node cafe.js
@@ -17,6 +17,8 @@ Payment: false
 order: 2X Latte
 price: 12 gel
 payment: true
+
+
 jabauri@Takos-MacBook-Air cafe % node cafe.js
 Corner Cafe is Open
 customer: Nino
